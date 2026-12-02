@@ -4,7 +4,7 @@ FROM caddy:${CADDY_VERSION}-builder AS builder
 RUN xcaddy build \
   --with github.com/caddy-dns/route53@v1.6.3 \
   --with github.com/caddy-dns/azure@v0.7.0 \
-  --with github.com/greenpau/caddy-security@v1.7.0
+  --with github.com/greenpau/caddy-security@v1.8.1
 
 FROM caddy:${CADDY_VERSION}
 
